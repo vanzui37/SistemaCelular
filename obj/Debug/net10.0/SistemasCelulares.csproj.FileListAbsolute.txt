@@ -1,0 +1,14 @@
+D:\Net_curso\SistemasCelulares\bin\Debug\net10.0\SistemasCelulares.exe
+D:\Net_curso\SistemasCelulares\bin\Debug\net10.0\SistemasCelulares.deps.json
+D:\Net_curso\SistemasCelulares\bin\Debug\net10.0\SistemasCelulares.runtimeconfig.json
+D:\Net_curso\SistemasCelulares\bin\Debug\net10.0\SistemasCelulares.dll
+D:\Net_curso\SistemasCelulares\bin\Debug\net10.0\SistemasCelulares.pdb
+D:\Net_curso\SistemasCelulares\obj\Debug\net10.0\SistemasCelulares.GeneratedMSBuildEditorConfig.editorconfig
+D:\Net_curso\SistemasCelulares\obj\Debug\net10.0\SistemasCelulares.AssemblyInfoInputs.cache
+D:\Net_curso\SistemasCelulares\obj\Debug\net10.0\SistemasCelulares.AssemblyInfo.cs
+D:\Net_curso\SistemasCelulares\obj\Debug\net10.0\SistemasCelulares.csproj.CoreCompileInputs.cache
+D:\Net_curso\SistemasCelulares\obj\Debug\net10.0\SistemasCelulares.dll
+D:\Net_curso\SistemasCelulares\obj\Debug\net10.0\refint\SistemasCelulares.dll
+D:\Net_curso\SistemasCelulares\obj\Debug\net10.0\SistemasCelulares.pdb
+D:\Net_curso\SistemasCelulares\obj\Debug\net10.0\SistemasCelulares.genruntimeconfig.cache
+D:\Net_curso\SistemasCelulares\obj\Debug\net10.0\ref\SistemasCelulares.dll
